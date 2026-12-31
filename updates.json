@@ -1,0 +1,31 @@
+{
+  "updates": [
+    {
+      "enabled": true,
+      "fwId": 25409,
+      "fileId": 25409,
+      "curefs": ["*"],
+      "fromVersions": ["*"],
+      "excludeVersions": [],
+      "targetVersion": "20.00.17.01",
+      "filename": "KaiOS_2.5.4_Stable_v9-signed.zip",
+      "size": 277755712,
+      "sha1": "88295f92bffd4c55890e57294da8bb4a0fa5dce7",
+      "downloadUrl": "https://github.com/dotrihoang2012/KaiOS-2.5.4-in-nokia-8110-4G/releases/download/Stable/KaiOS_2.5.4_Stable_v9-signed.zip",
+      "releaseDate": {
+        "year": "2026",
+        "month": "05",
+        "day": "24",
+        "hour": "12",
+        "minute": "46",
+        "second": "17",
+        "timezone": "GMT+7"
+      },
+      "publisher": "dotrihoang2012",
+      "releaseNotes": {
+        "vi": "KaiOS 2.5.4 Stable v9 cho Nokia 8110 4G:\n- Cap nhat thoi gian last updated\n- Sua loi Slide Manager\n- Them tuy chon Slide trong Cai dat",
+        "en": "KaiOS 2.5.4 Stable v9 for Nokia 8110 4G:\n- Update the new time last updated\n- Fix slide manager complete\n- Add slide options in settings"
+      }
+    }
+  ]
+}
