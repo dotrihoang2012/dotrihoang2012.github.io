@@ -7,7 +7,7 @@
       "curefs": ["*"],
       "fromVersions": ["*"],
       "excludeVersions": [],
-      "targetVersion": "20.00.17.01",
+      "targetVersion": "20.00.17.09",
       "filename": "KaiOS_2.5.4_Stable_v9-signed.zip",
       "size": 277755712,
       "sha1": "88295f92bffd4c55890e57294da8bb4a0fa5dce7",
