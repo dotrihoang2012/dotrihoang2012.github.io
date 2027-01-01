@@ -7,7 +7,7 @@
       "curefs": ["*"],
       "fromVersions": ["*"],
       "excludeVersions": [],
-      "targetVersion": "20.00.17.10",
+      "targetVersion": "Cavendish",
       "filename": "KaiOS_2.5.4_Stable_v10-signed.zip",
       "size": 341681917,
       "sha1": "163c8de559a8a7fd022a24a5de5f7e747af730ab",
