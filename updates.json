@@ -2,29 +2,29 @@
   "updates": [
     {
       "enabled": true,
-      "fwId": 25409,
-      "fileId": 25409,
+      "fwId": 25410,
+      "fileId": 25410,
       "curefs": ["*"],
       "fromVersions": ["*"],
       "excludeVersions": [],
-      "targetVersion": "20.00.17.09",
-      "filename": "KaiOS_2.5.4_Stable_v9-signed.zip",
-      "size": 277755712,
-      "sha1": "88295f92bffd4c55890e57294da8bb4a0fa5dce7",
-      "downloadUrl": "https://github.com/dotrihoang2012/KaiOS-2.5.4-in-nokia-8110-4G/releases/download/Stable/KaiOS_2.5.4_Stable_v9-signed.zip",
+      "targetVersion": "20.00.17.10",
+      "filename": "KaiOS_2.5.4_Stable_v10-signed.zip",
+      "size": 341680999,
+      "sha1": "4ba35d6d6354e88f005451b75e50456e69129301",
+      "downloadUrl": "https://github.com/dotrihoang2012/KaiOS-2.5.4-in-nokia-8110-4G/releases/download/Stable/KaiOS_2.5.4_Stable_v10-signed.zip",
       "releaseDate": {
-        "year": "2026",
-        "month": "05",
-        "day": "24",
-        "hour": "12",
-        "minute": "46",
-        "second": "17",
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "19",
+        "minute": "38",
+        "second": "23",
         "timezone": "GMT+7"
       },
       "publisher": "dotrihoang2012",
       "releaseNotes": {
-        "vi": "KaiOS 2.5.4 Stable v9 cho Nokia 8110 4G:\n- Cap nhat thoi gian last updated\n- Sua loi Slide Manager\n- Them tuy chon Slide trong Cai dat",
-        "en": "KaiOS 2.5.4 Stable v9 for Nokia 8110 4G:\n- Update the new time last updated\n- Fix slide manager complete\n- Add slide options in settings"
+        "vi": "KaiOS 2.5.4 Stable v10 cho Nokia 8110 4G:\n- Them chuc nang, Bao mat va tuy chinh trong Cai dat\n- Diet virus (Antivirus) & Bao mat nang cao\n- Cua so rieng tu moi trong trinh duyet\n- Khoa FRP (Factory Reset Protection)\n- Ho tro VPN & Trinh bao ve man hinh (Screensaver)\n- Cai dat ung dung & Go loi khong day trong menu Nha phat trien\n- Giao dien cai dat trong goi OTA zip",
+        "en": "KaiOS 2.5.4 Stable v10 for Nokia 8110 4G:\n- Add more functions, Security and customization in settings\n- Antivirus & Enhanced Security\n- New private window in the browser\n- FRP lock (Factory Reset Protection)\n- VPN & Screensaver\n- App install settings & Wireless debugging in developer menu\n- UI installation in OTA zip file"
       }
     }
   ]
