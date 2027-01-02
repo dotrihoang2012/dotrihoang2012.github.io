@@ -2,29 +2,29 @@
   "updates": [
     {
       "enabled": true,
-      "fwId": 25410,
-      "fileId": 25410,
+      "fwId": 25411,
+      "fileId": 25411,
       "curefs": ["*"],
       "fromVersions": ["*"],
       "excludeVersions": [],
-      "targetVersion": "Veloce",
-      "filename": "KaiOS_2.5.4_Stable_v10-signed.zip",
-      "size": 342302476,
-      "sha1": "9b13135dd92d3d0db8e4e69a7cf0ca558a9197b2",
-      "downloadUrl": "https://github.com/dotrihoang2012/KaiOS-2.5.4-in-nokia-8110-4G/releases/download/Stable/KaiOS_2.5.4_Stable_v10-signed.zip",
+      "targetVersion": "Solstice",
+      "filename": "KaiOS_2.5.4_Stable_v11-signed.zip",
+      "size": 342442513,
+      "sha1": "8d90587eeb44898c97705d68f906e641a675bb3b",
+      "downloadUrl": "https://github.com/dotrihoang2012/KaiOS-2.5.4-in-nokia-8110-4G/releases/download/Stable/KaiOS_2.5.4_Stable_v11-signed.zip",
       "releaseDate": {
         "year": "2027",
         "month": "01",
         "day": "02",
-        "hour": "10",
-        "minute": "49",
-        "second": "08",
+        "hour": "15",
+        "minute": "24",
+        "second": "05",
         "timezone": "GMT+7"
       },
       "publisher": "dotrihoang2012",
       "releaseNotes": {
-        "vi": "KaiOS 2.5.4 Stable v10 (Veloce) cho Nokia 8110 4G:\n- Them chuc nang, Bao mat va tuy chinh trong Cai dat\n- Diet virus (Antivirus) & Bao mat nang cao\n- Cua so rieng tu moi trong trinh duyet\n- Khoa FRP (Factory Reset Protection)\n- Ho tro VPN & Trinh bao ve man hinh (Screensaver)\n- Cai dat ung dung & Go loi khong day trong menu Nha phat trien\n- Google Assistant hoat dong\n- Giao dien cai dat trong goi OTA zip",
-        "en": "KaiOS 2.5.4 Stable v10 (Veloce) for Nokia 8110 4G:\n- Add more functions, security, and customization in settings\n- Antivirus & Enhanced Security\n- New private window in the browser\n- FRP lock (Factory Reset Protection)\n- VPN & Screensaver\n- App install settings & Wireless debugging in developer menu\n- Google Assistant works\n- UI installation in OTA zip file"
+        "vi": "KaiOS 2.5.4 Stable v11 (Solstice) cho Nokia 8110 4G:\n- Them chuc nang, bao mat va tuy chinh trong Cai dat\n- Diet virus (Antivirus) & Bao mat nang cao\n- Cua so rieng tu moi trong trinh duyet\n- Khoa FRP (Factory Reset Protection)\n- Ho tro VPN & Trinh bao ve man hinh (Screensaver)\n- Cai dat ung dung & Go loi khong day trong menu Nha phat trien\n- Google Assistant hoat dong\n- Giao dien cai dat trong goi OTA zip\n- Sua loi app FOTA khong doi duoc Automatic updates (va dong bo FTU)",
+        "en": "KaiOS 2.5.4 Stable v11 (Solstice) for Nokia 8110 4G:\n- Add more functions, security, and customization in settings\n- Antivirus & Enhanced Security\n- New private window in the browser\n- FRP lock (Factory Reset Protection)\n- VPN & Screensaver\n- App install settings & Wireless debugging in developer menu\n- Google Assistant works\n- UI installation in OTA zip file\n- Fix Fota app can't change Automatic updates"
       }
     }
   ]
